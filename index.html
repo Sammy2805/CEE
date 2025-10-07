@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christiana | Essence Elegance</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="./favicon_io (3)/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon_io (3)/favicon-32x32.png ">
+<link rel="icon" type="image/png" sizes="16x16" href="./favicon_io (3)/favicon-16x16.png">
+<link rel="manifest" href="./favicon_io (3)/site.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <!-- Header -->
+<header class="navbar">
+  <img src="./logo oyin.png" alt="Christiana Logo" class="logo" style="width: 70px; height: auto;">
+
+  <!-- Hamburger icon -->
+  <div class="hamburger" id="hamburger">
+    ☰
+  </div>
+
+<nav id="nav-menu">
+  <ul>
+    <li><a href="index.html#home" style="color: #C99A4E;">Home</a></li>
+    <li><a href="perfumes.html" style="color: #C99A4E;">Perfumes</a></li>
+    <li><a href="totes.html" style="color: #C99A4E;">Tote Bags</a></li>
+    <li><a href="facials.html" style="color: #C99A4E;">Facials</a></li>
+    <li><a href="index.html#about" style="color: #C99A4E;">About</a></li>
+    <li><a href="index.html#contact" style="color: #C99A4E;">Contact</a></li>
+    <li><a href="index.html#cart">🛒</a></li>
+  </ul>
+</nav>
+
+</header>
+
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1 style="font-weight: bolder;">Christiana Essence Elegance</h1>
+    <p>Welcome to <span style="color: #C99A4E; font-weight: bolder;">Christiana Essence Elegance</span>, where we specialize in the art of fragrance. <br> Our passion is to create captivating scents that evoke emotions, memories, and a sense of luxury. With a commitment to quality and creativity, <br> we offer a diverse range of perfumes crafted from the finest ingredients sourced from around the world. <br>  Whether you're seeking a signature scent, a unique gift, or a touch of elegance,<span style="color: #C99A4E; font-weight: bolder;">Christiana Essence Elegance</span>  is your destination for exquisite fragrances.</p>
+    <p>Perfumes • Scents • Tote Bags • Skin Care</p>
+    <a href="#perfumes" class="btn">Shop Now</a>
+  </section>
+
+  <!-- Special Occasion Countdown -->
+  <section id="countdown" class="countdown">
+    <h2>✨ New Collection Launching Soon! ✨</h2>
+    <p>Get ready for our next drop</p>
+    <div id="timer">
+      <span id="days">00</span>d :
+      <span id="hours">00</span>h :
+      <span id="minutes">00</span>m :
+      <span id="seconds">00</span>s
+    </div>
+  </section>
+
+  <!-- Perfumes & Scents Section -->
+  <section id="perfumes" class="shop">
+    <h2>Perfumes & Scents</h2>
+    <div class="products">
+      <div class="card">
+        <img src="./product/9PM REBEL  60,000.jpg" alt="Perfume" class="hover-img" data-alt="./product/9PM REBEL  60,000.jpg">
+        <h3>Asad</h3>
+        <p style="font-weight: bolder;">&#8358;60,000</p>
+        <button onclick="addToCart('Luxury Perfume', 49000)">Add to Cart</button>
+      </div>
+      <div class="card">
+        <img src="./product/ginie collection luxury fragrance eeu de parfum.jpg" alt="Perfume" class="hover-img" data-alt="./product/ginie collection luxury fragrance eeu de parfum.jpg">
+        <h3>Genie Collection</h3>
+        <p style="font-weight: bolder;">&#8358;3,500</p>
+        <button onclick="addToCart('Floral Essence', 22000)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tote Bags Section -->
+  <section id="totes" class="shop">
+    <h2>Tote Bags</h2>
+    <div class="products">
+      <div class="card">
+        <img src="./micheal kors 2.jpg" alt="Tote Bag" class="hover-img" data-alt="./micheal kors 2.jp">
+        <h3>MICHAEL Michael Kors Tote Bag Black</h3>
+        <p style="font-weight: bolder;">&#8358;22,000</p>
+        <button onclick="addToCart('Elegant Tote Bag', 22000)">Add to Cart</button>
+      </div>
+      <div class="card">
+        <img src="./micheal kors 1.jpg" alt="Tote Bag" class="hover-img" data-alt="./micheal kors 1.jpg">
+        <h3>MICHAEL Michael Kors Tote Bag Brown</h3>
+         <p style="font-weight: bolder;">&#8358;25,000</p>
+        <button onclick="addToCart('Classic Leather Tote', 25000)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facials & Skin Care Section -->
+  <section id="facials" class="shop">
+    <h2>Facials & Skin Care</h2>
+    <div class="products">
+      <div class="card">
+        <img src="./face mask.jpg" alt="Skin Care" class="hover-img" data-alt="./face mask.jpg">
+        <h3>Face Mask</h3>
+        <p style="font-weight: bolder;">&#8358;5,000</p>
+        <button onclick="addToCart('Skin Care Set', 5000)">Add to Cart</button>
+      </div>
+      <div class="card">
+        <img src="./lip mask.jpg" alt="Facial" class="hover-img" data-alt="./lip mask.jpg">
+        <h3>Glow Facial Kit</h3>
+       <p style="font-weight: bolder;">&#8358;3,000</p>
+        <button onclick="addToCart('Glow Facial Kit', 3000)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+      At CEE, we believe in elegance through essence. Our perfumes, tote bags, and skincare 
+      products are crafted to bring out your confidence and style.
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+<form id="whatsapp-form">
+  <input type="text" id="name" placeholder="Your Name" required>
+  <input type="email" id="email" placeholder="Your Email" required>
+  <textarea id="message" placeholder="Your Message" required></textarea>
+  <button type="submit" style="border: 2px solid white;">Send Message</button>
+</form>
+
+  </section>
+
+  <!-- Cart -->
+  <section id="cart" class="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p id="total">Total: $0</p>
+  </section>
+
+  <footer style="background: #2b0f0a;">
+    <p style="color: white;">© 2025 Christiana Essence Elegance. All rights reserved.</p>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/2348029308898" class="whatsapp-float" target="_blank">💬</a>
+
+  <script src="./main.js"></script>
+</body>
+</html>
